@@ -14,7 +14,7 @@ prboom: $(OBJ_FILES) Makefile
 	$(CC) -static $(CFLAGS) -o prboom $(OBJ_FILES) -lm -lrt
 
 extension: prboom
-	mv $< extensions/prboom/$<
+	mv $< extensions/DOOM/$<
 	zip -r DOOM.zip extensions
 
 clean:
