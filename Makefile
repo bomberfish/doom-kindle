@@ -1,6 +1,6 @@
 INCLUDE=-Isrc/ -Isrc/KDL -I.
 
-CFLAGS=$(INCLUDE) -D_GNU_SOURCE -DHAVE_CONFIG_H -DDISABLE_DOUBLEBUFFER
+CFLAGS=$(INCLUDE) -lm -D_GNU_SOURCE -DHAVE_CONFIG_H -DDISABLE_DOUBLEBUFFER
 
 C_FILES=$(wildcard src/*.c) $(wildcard src/KDL/*.c)
 OBJ_FILES=$(patsubst %.c,%.o,$(C_FILES))
@@ -11,7 +11,7 @@ src/%.o: src/%.c
 	$(CC) -c $(CFLAGS) $< -o $@
 
 prboom: $(OBJ_FILES) Makefile
-	$(CC) -lm -static $(CFLAGS) -o prboom $(OBJ_FILES)
+	$(CC) -static $(CFLAGS) -o prboom $(OBJ_FILES)
 
 extension: prboom
 	mv $< extensions/prboom/$<
