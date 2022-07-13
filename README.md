@@ -15,8 +15,8 @@ Doom on Kindle.
 
 4: Export `CC` to the path of the GCC you got in the last step. For example, `export CC=/path/to/arm-kindlepw2-linux-gnueabi-gcc`
 
-5: Run `make -j`
+5: Run `make extension -j`
 
-6: Put the extensions/DOOM folder into your KUAL extensions folder.
+6: Unzip DOOM.zip into your the root folder of your Kindle's USB storage.
 
 7: Enjoy a game of DOOM on a 2.2Hz grayscale display! External keyboard may be required.
