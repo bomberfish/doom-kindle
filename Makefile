@@ -11,7 +11,7 @@ src/%.o: src/%.c
 	$(CC) -c $(CFLAGS) $< -o $@
 
 prboom: $(OBJ_FILES) Makefile
-	$(CC) -static $(CFLAGS) -o prboom $(OBJ_FILES) -lm
+	$(CC) -static $(CFLAGS) -o prboom $(OBJ_FILES) -lm -lrt
 
 extension: prboom
 	mv $< extensions/prboom/$<
