@@ -1,6 +1,6 @@
-INCLUDE=-Isrc/ -Isrc/KDL -I.
+INCLUDE=-lm -Isrc/ -Isrc/KDL -I.
 
-CFLAGS=$(INCLUDE) -lm -D_GNU_SOURCE -DHAVE_CONFIG_H -DDISABLE_DOUBLEBUFFER
+CFLAGS=$(INCLUDE) -D_GNU_SOURCE -DHAVE_CONFIG_H -DDISABLE_DOUBLEBUFFER
 
 C_FILES=$(wildcard src/*.c) $(wildcard src/KDL/*.c)
 OBJ_FILES=$(patsubst %.c,%.o,$(C_FILES))
