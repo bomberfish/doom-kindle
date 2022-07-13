@@ -47,9 +47,9 @@
 #include <sys/wait.h>
 #endif
 
-#ifdef USE_SDL_NET
- #include "SDL.h"
-#endif
+// #ifdef USE_SDL_NET
+//  #include "SDL.h"
+// #endif
 
 #include "doomtype.h"
 #include "doomstat.h"

@@ -38,7 +38,7 @@
 
 #include <stdlib.h>
 
-#include "SDL.h"
+// #include "SDL.h"
 
 #ifdef HAVE_LIBPNG
 #include <png.h>

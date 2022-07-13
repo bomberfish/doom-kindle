@@ -38,7 +38,7 @@
 #include "config.h"
 #endif
 #ifdef USE_SDL
-#include "SDL.h"
+// #include "SDL.h"
 #endif
 #include "doomstat.h"
 #include "d_net.h"

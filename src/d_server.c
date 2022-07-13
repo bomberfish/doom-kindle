@@ -50,9 +50,9 @@
 #include <signal.h>
 #include <sys/types.h>
 
-#ifdef USE_SDL_NET
- #include "SDL.h"
-#endif
+// #ifdef USE_SDL_NET
+//  #include "SDL.h"
+// #endif
 
 #include "doomtype.h"
 #include "protocol.h"
