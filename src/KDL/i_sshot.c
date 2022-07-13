@@ -57,5 +57,3 @@ int I_ScreenShot (const char *fname)
 {
 
 }
-
-#endif // HAVE_LIBPNG
