@@ -1,0 +1,11 @@
+{
+    "items": [{
+        "name": "DOOM",
+        "items": [{
+            "name": "Play DOOM",
+            "action": "./start.sh",
+            "refresh": false,
+            "exitmenu": false
+        }]
+    }]
+}

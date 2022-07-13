@@ -1,0 +1,5 @@
+DOOM.WAD
+*.o
+/prboom
+/extensions/DOOM/prboom
+*.zip
